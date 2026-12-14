@@ -18,11 +18,12 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Pull latest Zenn posts
-        uses: gautamkrishnar/blog-post-workflow@1
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: 'https://zenn.dev/luth/feed'
           max_post_count: 5
           template: '- `$date` [$title]($url)$newline'
+          tag_post_pre_newline: true
           date_format: 'yyyy-mm-dd'
           commit_message: 'docs(readme): Zennの最新記事一覧を自動更新'
           retry_count: 3
