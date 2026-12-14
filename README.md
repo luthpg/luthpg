@@ -1,16 +1,18 @@
 <div align="center">
 
 <!-- Hero Banner -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=180&section=header&text=luth&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Turning%20daily%20hassles%20into%20comfort.&descAlignY=62&descSize=18" width="100%" alt="luth banner" />
 
 <br />
 
-**OSS Developer & Full-Stack TypeScript Enthusiast**  
+**OSS Developer & Full-Stack TypeScript Enthusiast**\
 Bridging heavy workflow automation and modern web frontends — building the **`@ciderjs`** TypeScript ecosystem for Google Apps Script and edge-first web apps.
 
 <br />
 
 <!-- Navigation / Social Links -->
+
 <a href="https://ciderlabs.link">
   <img src="https://img.shields.io/badge/Portfolio-ciderlabs.link-0EA5E9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" />
 </a>
@@ -43,11 +45,11 @@ Bridging heavy workflow automation and modern web frontends — building the **`
 
 <br />
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | TypeScript, React, Next.js, Vue 3, TanStack Start / Router, HonoX, Tailwind CSS, shadcn/ui |
+| Category           | Technologies                                                                                    |
+| :----------------- | :---------------------------------------------------------------------------------------------- |
+| **Frontend**       | TypeScript, React, Next.js, Vue 3, TanStack Start / Router, HonoX, Tailwind CSS, shadcn/ui      |
 | **Backend & Edge** | Hono, Cloudflare Workers / D1 / Durable Objects, Convex, Supabase, Firebase, Google Apps Script |
-| **Tooling & DX** | Vite, Rolldown, Vitest, Biome, pnpm, Docker |
+| **Tooling & DX**   | Vite, Rolldown, Vitest, Biome, pnpm, Docker                                                     |
 
 <br />
 
@@ -55,21 +57,21 @@ Bridging heavy workflow automation and modern web frontends — building the **`
 
 A collection of TypeScript libraries and CLI tools designed to bring modern frontend & testing workflows to Google Apps Script.
 
-| Package | Description | npm |
-| :--- | :--- | :--- |
-| **[@ciderjs/gasbombe](https://github.com/luthpg/gasbombe)** | CLI & TypeScript project generator for GAS (AI Agent-Ready) ・ [Docs](https://ciderlabs.link/docs/gasbombe/) | [![npm](https://img.shields.io/npm/v/@ciderjs/gasbombe.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasbombe) [![downloads](https://img.shields.io/npm/dm/@ciderjs/gasbombe?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasbombe) |
-| **[@ciderjs/gasnuki](https://github.com/luthpg/gasnuki)** | Typed connector between GAS server functions and frontend | [![npm](https://img.shields.io/npm/v/@ciderjs/gasnuki.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasnuki) [![downloads](https://img.shields.io/npm/dm/@ciderjs/gasnuki?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasnuki) |
-| **[@ciderjs/city-gas](https://github.com/luthpg/city-gas)** | TypeScript router library for GAS Web Apps | [![npm](https://img.shields.io/npm/v/@ciderjs/city-gas.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/city-gas) [![downloads](https://img.shields.io/npm/dm/@ciderjs/city-gas?style=flat-square)](https://www.npmjs.com/package/@ciderjs/city-gas) |
-| **[@ciderjs/clasp-auth](https://github.com/ciderjs/clasp-auth)** | CI/CD helper for `@google/clasp` authentication | [![npm](https://img.shields.io/npm/v/@ciderjs/clasp-auth.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/clasp-auth) [![downloads](https://img.shields.io/npm/dm/@ciderjs/clasp-auth?style=flat-square)](https://www.npmjs.com/package/@ciderjs/clasp-auth) |
-| **[@ciderjs/vitest-plugin-gas-mock](https://github.com/luthpg/vitest-plugin-gas-mock)** | Vitest plugin to mock the GAS runtime environment | [![npm](https://img.shields.io/npm/v/@ciderjs/vitest-plugin-gas-mock.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/vitest-plugin-gas-mock) [![downloads](https://img.shields.io/npm/dm/@ciderjs/vitest-plugin-gas-mock?style=flat-square)](https://www.npmjs.com/package/@ciderjs/vitest-plugin-gas-mock) |
-| **[@ciderjs/dgs](https://github.com/luthpg/dgs)** | Utility library for typed GAS "Libraries" | [![npm](https://img.shields.io/npm/v/@ciderjs/dgs.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/dgs) [![downloads](https://img.shields.io/npm/dm/@ciderjs/dgs?style=flat-square)](https://www.npmjs.com/package/@ciderjs/dgs) |
+| Package                                                                                 | Description                                                                                                     | npm                                                                                                                                                                                                                                                                                                                        |
+| :-------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[@ciderjs/gasbombe](https://github.com/luthpg/gasbombe)**                             | CLI & TypeScript project generator for GAS (AI Agent-Ready) ・ [Docs](https://ciderlabs.link/docs/gasbombe/)     | [![npm](https://img.shields.io/npm/v/@ciderjs/gasbombe.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasbombe) [![downloads](https://img.shields.io/npm/dm/@ciderjs/gasbombe?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasbombe)                                                         |
+| **[@ciderjs/gasnuki](https://github.com/luthpg/gasnuki)**                               | Typed connector between GAS server functions and frontend ・ [Docs](https://ciderlabs.link/docs/gasnuki/)        | [![npm](https://img.shields.io/npm/v/@ciderjs/gasnuki.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasnuki) [![downloads](https://img.shields.io/npm/dm/@ciderjs/gasnuki?style=flat-square)](https://www.npmjs.com/package/@ciderjs/gasnuki)                                                             |
+| **[@ciderjs/city-gas](https://github.com/luthpg/city-gas)**                             | TypeScript router library for GAS Web Apps ・ [Docs](https://ciderlabs.link/docs/city-gas/)                      | [![npm](https://img.shields.io/npm/v/@ciderjs/city-gas.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/city-gas) [![downloads](https://img.shields.io/npm/dm/@ciderjs/city-gas?style=flat-square)](https://www.npmjs.com/package/@ciderjs/city-gas)                                                         |
+| **[@ciderjs/clasp-auth](https://github.com/ciderjs/clasp-auth)**                        | CI/CD helper for `@google/clasp` authentication ・ [Docs](https://ciderlabs.link/docs/clasp-auth/)               | [![npm](https://img.shields.io/npm/v/@ciderjs/clasp-auth.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/clasp-auth) [![downloads](https://img.shields.io/npm/dm/@ciderjs/clasp-auth?style=flat-square)](https://www.npmjs.com/package/@ciderjs/clasp-auth)                                                 |
+| **[@ciderjs/vitest-plugin-gas-mock](https://github.com/luthpg/vitest-plugin-gas-mock)** | Vitest plugin to mock the GAS runtime environment ・ [Docs](https://ciderlabs.link/docs/vitest-plugin-gas-mock/) | [![npm](https://img.shields.io/npm/v/@ciderjs/vitest-plugin-gas-mock.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/vitest-plugin-gas-mock) [![downloads](https://img.shields.io/npm/dm/@ciderjs/vitest-plugin-gas-mock?style=flat-square)](https://www.npmjs.com/package/@ciderjs/vitest-plugin-gas-mock) |
+| **[@ciderjs/dgs](https://github.com/luthpg/dgs)**                                       | Utility library for typed GAS "Libraries"                                                                       | [![npm](https://img.shields.io/npm/v/@ciderjs/dgs.svg?style=flat-square)](https://www.npmjs.com/package/@ciderjs/dgs) [![downloads](https://img.shields.io/npm/dm/@ciderjs/dgs?style=flat-square)](https://www.npmjs.com/package/@ciderjs/dgs)                                                                             |
 
 <details>
 <summary><strong>🔧 Build Plugins</strong> (Vite / Rolldown)</summary>
 <br />
 
-- **[vite-plugin-google-apps-script](https://github.com/luthpg/vite-plugin-google-apps-script)** — Vite plugin to bundle and upload HTMLService apps to GAS via `@google/clasp`.
-- **[rolldown-plugin-remove-export](https://github.com/luthpg/rolldown-plugin-remove-export)** — Rolldown/Rollup plugin to strip `export` statements from bundled output.
+- **[vite-plugin-google-apps-script](https://github.com/luthpg/vite-plugin-google-apps-script)** — Vite plugin to bundle and upload HTMLService apps to GAS via `@google/clasp` ・ [Docs](https://ciderlabs.link/docs/vite-plugin-google-apps-script/)
+- **[rolldown-plugin-remove-export](https://github.com/luthpg/rolldown-plugin-remove-export)** — Rolldown/Rollup plugin to strip `export` statements from bundled output ・ [Docs](https://ciderlabs.link/docs/rolldown-plugin-remove-export/)
 
 </details>
 
@@ -80,21 +82,21 @@ A collection of TypeScript libraries and CLI tools designed to bring modern fron
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🏠 <a href="https://github.com/luthpg/poohma">PoohMa</a></strong> · <a href="https://poohma.ciderlabs.link/">Live ↗</a><br />
+      <strong>🏠 <a href="https://github.com/luthpg/poohma">PoohMa</a></strong> · <a href="https://poohma.ciderlabs.link/">Live ↗</a> · <a href="https://ciderlabs.link/projects/poohma/">Overview</a><br />
       Family account manager built for everyday household management.<br />
       <sub><code>TanStack Start</code> <code>Convex</code> <code>Firebase Auth</code> <code>shadcn/ui</code></sub>
     </td>
     <td width="50%" valign="top">
-      <!-- <strong>🔥 <a href="https://github.com/luthpg/irori">Irori</a></strong> · <a href="https://irori.ciderlabs.link">Live ↗</a><br />
-      Lifestyle-stance chat application focused on privacy and comfort.<br />
-      <sub><code>TypeScript</code> <code>Cloudflare</code> <code>Web App</code></sub> -->
+      <strong>📦 <a href="https://github.com/luthpg/linkbox">linkbox</a></strong> · <a href="https://linkbox.ciderlabs.link/">Live ↗</a> · <a href="https://ciderlabs.link/projects/linkbox/">Overview</a><br />
+      Simple, API-friendly webpage bookmark & link management tool.<br />
+      <sub><code>Next.js</code> <code>Convex</code> <code>Clerk</code> <code>shadcn/ui</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>📦 <a href="https://github.com/luthpg/linkbox">linkbox</a></strong> · <a href="https://linkbox.ciderlabs.link/">Live ↗</a><br />
-      Simple, API-friendly webpage bookmark & link management tool.<br />
-      <sub><code>Next.js</code> <code>Convex</code> <code>Clerk</code> <code>shadcn/ui</code></sub>
+      <strong>✨ <a href="https://github.com/luthpg/ciderlabs">ciderlabs</a></strong> · <a href="https://ciderlabs.link/">Live ↗</a><br />
+      Portfolio, OSS documentation hub, and technical articles.<br />
+      <sub><code>Astro</code> <code>TypeScript</code> <code>Cloudflare</code></sub>
     </td>
     <td width="50%" valign="top">
       <strong>🚌 <a href="https://github.com/luthpg/transit-line">transit-line</a></strong><br />
@@ -129,7 +131,7 @@ A collection of TypeScript libraries and CLI tools designed to bring modern fron
 
 <!-- BLOG-POST-LIST:END -->
 
-<sub>More on <a href="https://zenn.dev/luth">Zenn ↗</a></sub>
+<sub>More on <a href="https://zenn.dev/luth">Zenn ↗</a> · <a href="https://ciderlabs.link/articles/">ciderlabs.link ↗</a></sub>
 
 <br />
 
