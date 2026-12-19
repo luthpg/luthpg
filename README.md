@@ -123,11 +123,11 @@ A collection of TypeScript libraries and CLI tools designed to bring modern fron
 ## 📝 Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-17` [AIエージェントにGASを書かせるとうまく動かない問題を、最初からテンプレートジェネレータで解決しておく](https://zenn.dev/luth/articles/gasbombe-ai-ready)
 - `2026-12-16` [「ルールが腐るAI開発」を構造で解く。3層AIナレッジ基盤・HITLゲート・Agent Skill化の実践](https://zenn.dev/luth/articles/ai-knowledge-bootstrap)
 - `2026-10-03` [「知らんサーバーにパスワードを預けたくない」から始めた家族向けE2EE設計](https://zenn.dev/luth/articles/e2ee-design-poohma)
 - `2026-08-26` [GASの業務ロジックをローカルでテストしたい ── GASの制約をOSSで越える](https://zenn.dev/luth/articles/use-vitest-gas-oss)
 - `2026-02-17` [持続可能なGASトリガー管理のベストプラクティス](https://zenn.dev/luth/articles/trigger-for-gas)
-- `2026-02-13` [OSS開発で目指す快適すぎるclasp開発環境](https://zenn.dev/luth/articles/gas-env-with-oss)
 
 <!-- BLOG-POST-LIST:END -->
 
